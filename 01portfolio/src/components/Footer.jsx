@@ -13,7 +13,7 @@ const Footer = () => {
         <footer className="bg-neo-dark text-white py-12 border-t-3 border-black">
             <div className="container mx-auto px-4 flex flex-col md:flex-row justify-between items-center gap-8">
                 <div className="text-center md:text-left">
-                    <h2 className="text-3xl font-display font-bold mb-2">Preet Chaudhary Portfolio</h2>
+                    <h2 className="text-3xl font-display font-bold mb-2">Abhishek Portfolio</h2>
                     <p className="text-gray-400 mb-2">© {new Date().getFullYear()} All rights reserved.</p>
                     <div className="flex items-center justify-center md:justify-start gap-2 text-gray-300">
                         <Phone size={16} />

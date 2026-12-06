@@ -1,7 +1,5 @@
 import React from "react";
 import { motion } from "framer-motion";
-
-
 import leetcode from '../assets/leetcode.png'
 
 
@@ -9,7 +7,7 @@ const CodingProfiles = () => {
   const profilesData = [
     {
       platform: "LeetCode",
-      link: "https://leetcode.com/u/Preet_Chaudhary264/",
+      link: "https://leetcode.com/u/abhishek941122/",
       image: leetcode,
     },
 ];

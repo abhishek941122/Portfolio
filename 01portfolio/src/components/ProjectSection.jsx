@@ -2,6 +2,8 @@
 import { motion } from 'framer-motion';
 import { FaGithub } from "react-icons/fa";
 import { ExternalLink, Play } from "lucide-react";
+import green from '../assets/Greencart.png'
+import Resume from '../assets/Resume.webp'
 
 
 
@@ -11,6 +13,7 @@ const ProjectSection = () => {
             id: 0,
             title: "AI Resume Builder",
             description: "An AI platform that analyse resume intelligent and generate resume based on skill gap ",
+            image:Resume,
             
             tags: ["React JS", "Express JS", "Github Rest Api", "Gemini AI","Node JS","MongodB"],
             
@@ -20,8 +23,10 @@ const ProjectSection = () => {
             id: 1,
             title: "GreenCart",
             description: "An Grocery shopping website  that Customers can search for groceries, add items to their cart, and place orders. Sellers can use a dedicated dashboard to add products, view their catalog, and track customer orders. ",
+
             
             tags: ["React.js", "Express.js", 'Node.js',"MongoDB","JWT","Razorpay","Cloudinary"],
+            image:green,
            
             githubUrl: "https://github.com/abhishek941122/Green-Cart",
         },

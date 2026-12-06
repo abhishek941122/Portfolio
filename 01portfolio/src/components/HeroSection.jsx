@@ -30,7 +30,7 @@ const HeroSection = () => {
                     <h1 className="text-6xl md:text-8xl lg:text-9xl font-display font-black mb-6 leading-none uppercase">
                         Abhishek
                         <br />
-                        <span className="text-transparent bg-clip-text bg-gradient-to-r from-neo-main to-neo-accent stroke-black" style={{ WebkitTextStroke: '3px black' }}>
+                        <span className="text-transparent bg-clip-text bg-linear-to-r from-neo-main to-neo-accent stroke-black" style={{ WebkitTextStroke: '3px black' }}>
                     
                         </span>
                     </h1>
@@ -108,6 +108,8 @@ const HeroSection = () => {
             <div className="absolute top-20 left-10 w-20 h-20 bg-neo-yellow border-3 border-black rounded-full opacity-50 hidden md:block pointer-events-none"></div>
             <div className="absolute top-1/2 right-10 w-32 h-32 bg-neo-accent border-3 border-black opacity-50 hidden md:block pointer-events-none"></div>
         </section>
+        
+        
     );
 };
 
