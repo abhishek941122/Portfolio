@@ -114,7 +114,6 @@ const HeroSection = () => {
             </div>
 
             {/* Background Elements (retained) */}
-            <div className="absolute top-20 left-10 w-20 h-20 bg-neo-yellow border-3 border-black rounded-full opacity-50 hidden md:block pointer-events-none"></div>
             <div className="absolute top-1/2 right-10 w-32 h-32 bg-neo-accent border-3 border-black opacity-50 hidden md:block pointer-events-none"></div>
         </section>
         
