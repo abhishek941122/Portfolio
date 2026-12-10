@@ -63,6 +63,7 @@ h6 {
 /* Smooth Scroll */
 html {
   scroll-behavior: smooth;
+  scroll-padding-top: 5rem;
 }
 
 /* Custom Scrollbar */

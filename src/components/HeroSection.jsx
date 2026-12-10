@@ -4,10 +4,10 @@ import profileImg from '../assets/profile.jpg';
 
 const HeroSection = () => {
     return (
-        <section className="min-h-screen flex flex-col pt-24 relative overflow-hidden bg-neo-bg">
+        <section className="min-h-screen flex flex-col pt-20 relative overflow-hidden bg-neo-bg">
 
             {/* Hero Intro */}
-            <div className="container mx-auto px-4 text-center z-10 flex-grow flex flex-col justify-center items-center py-6">
+            <div className="container mx-auto px-4 text-center z-10 flex-grow flex flex-col justify-center items-center py-4">
                 <motion.div
                     initial={{ opacity: 0, y: 50 }}
                     animate={{ opacity: 1, y: 0 }}
@@ -18,7 +18,7 @@ const HeroSection = () => {
                             <img
                                 src={profileImg}
                                 alt="Abhishek"
-                                className="w-full h-full object-cover scale-110"
+                                className="w-full h-full object-cover object-top"
                             />
                         </div>
                     </div>
@@ -48,7 +48,7 @@ const HeroSection = () => {
                         I build things for the web. Sometimes they break, but mostly they look cool.
                     </p>
 
-                    <div className="flex flex-col md:flex-row gap-4 justify-center items-center mb-12">
+                    <div className="flex flex-col md:flex-row gap-4 justify-center items-center mb-6">
                         <a href="https://drive.google.com/file/d/1RUkMxrhlcH8L30s1ZHwp6Rzt6oXBCSeV/view?usp=drivesdk" target="_blank" rel="noopener noreferrer" className="neo-btn text-xl">
                             VIEW RESUME
                         </a>
@@ -60,11 +60,11 @@ const HeroSection = () => {
             </div>
 
             {/* Marquee Separator */}
-            <div className="w-full bg-neo-yellow border-y-3 border-black py-3 overflow-hidden whitespace-nowrap mb-20">
+            <div className="w-full bg-neo-yellow border-y-3 border-black py-3 overflow-hidden whitespace-nowrap mb-16">
                 <motion.div
-                    className="inline-block"
-                    animate={{ x: [0, -1000] }}
-                    transition={{ repeat: Infinity, duration: 20, ease: "linear" }}
+                    className="flex w-max"
+                    animate={{ x: ["0%", "-50%"] }}
+                    transition={{ repeat: Infinity, duration: 22, ease: "linear" }}
                 >
                     {[...Array(10)].map((_, i) => (
                         <span key={i} className="text-2xl font-bold mx-8">
@@ -75,7 +75,7 @@ const HeroSection = () => {
             </div>
 
             {/* Merged About Content ★ REACT JS ★ TAILWIND ★ DESIGN ★ NODE JS ★ PYTHON ★ JAVASCRIPT ★*/}
-            <div id="about" className="container mx-auto px-4 pb-20">
+            <div id="about" className="container mx-auto px-4 pb-20 relative z-10">
                 <h2 className="text-5xl md:text-7xl font-display font-black mb-16 text-center uppercase">
                     Who Am I?
                 </h2>

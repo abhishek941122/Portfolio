@@ -34,11 +34,11 @@ const Education = () => {
                         className="neo-card bg-white hover:bg-neo-yellow/40 flex flex-col md:flex-row items-center justify-between transition-colors"
                     >
                         <div className="flex items-center gap-6 w-full md:w-auto">
-                            <div className="w-12 h-12 rounded-full bg-white border flex items-center justify-center overflow-hidden flex-shrink-0">
+                            <div className="w-12 h-12 rounded-full bg-white border-2 border-black flex items-center justify-center overflow-hidden flex-shrink-0">
                                 <img
                                     src={edu.image}
                                     alt={edu.college}
-                                    className="w-full h-full object-contain border-gray-900"
+                                    className="w-full h-full object-cover"
                                 />
                             </div>
 

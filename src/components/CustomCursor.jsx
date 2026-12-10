@@ -18,9 +18,15 @@ const CustomCursor = () => {
         const mediaQuery = window.matchMedia('(hover: hover) and (pointer: fine)');
         if (!mediaQuery.matches) return;
 
+        let initialized = false;
         const handleMouseMove = (e) => {
             cursorX.set(e.clientX);
             cursorY.set(e.clientY);
+            if (!initialized) {
+                ringX.jump(e.clientX);
+                ringY.jump(e.clientY);
+                initialized = true;
+            }
             setIsVisible(true);
             setIsHovering(Boolean(e.target?.closest?.(INTERACTIVE_SELECTOR)));
         };
@@ -40,7 +46,7 @@ const CustomCursor = () => {
             window.removeEventListener('mouseup', handleMouseUp);
             document.documentElement.removeEventListener('mouseleave', handleMouseLeave);
         };
-    }, [cursorX, cursorY]);
+    }, [cursorX, cursorY, ringX, ringY]);
 
     if (!isVisible) return null;
 
