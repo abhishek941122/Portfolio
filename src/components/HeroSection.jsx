@@ -1,5 +1,6 @@
 import { motion } from 'framer-motion';
 import Education from './Education';
+import profileImg from '../assets/profile.jpg';
 
 const HeroSection = () => {
     return (
@@ -12,6 +13,16 @@ const HeroSection = () => {
                     animate={{ opacity: 1, y: 0 }}
                     transition={{ duration: 0.5 }}
                 >
+                    <div className="mb-6 flex justify-center">
+                        <div className="w-36 h-36 md:w-44 md:h-44 rounded-full border-4 border-black shadow-neo overflow-hidden bg-white">
+                            <img
+                                src={profileImg}
+                                alt="Abhishek"
+                                className="w-full h-full object-cover"
+                            />
+                        </div>
+                    </div>
+
                     <div className="inline-block bg-neo-main text-white px-4 py-1 border-3 border-black mb-6 font-bold shadow-neo transform -rotate-2">
                         Hi !! This is <motion.span
                             animate={{ rotate: [0, 14, -8, 14, -4, 10, 0, 0] }}
