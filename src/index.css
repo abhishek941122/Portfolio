@@ -22,7 +22,7 @@
 
 
 body {
-  @apply bg-neo-bg text-neo-dark font-sans overflow-x-hidden cursor-none;
+  @apply bg-neo-bg text-neo-dark font-sans overflow-x-hidden md:cursor-none;
 }
 
 h1,
