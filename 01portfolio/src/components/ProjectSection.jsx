@@ -4,7 +4,7 @@ import { FaGithub } from "react-icons/fa";
 import { ExternalLink, Play } from "lucide-react";
 import green from '../assets/Greencart.png'
 import Resume from '../assets/Resume.webp'
-
+import youtube from '../assets/youtube.png'
 
 
 const ProjectSection = () => {
@@ -37,6 +37,7 @@ const ProjectSection = () => {
                 "YouTube Watch System is a web app for discovering and watching YouTube videos. Users can search by keyword, browse the results, and play a video directly on its watch page.",
            
             tags: ["MERN", "Gemini AI", "Socket.io"],
+            image:youtube,
            
             githubUrl: "https://github.com/abhishek941122/youtube-watch-system",
         }
