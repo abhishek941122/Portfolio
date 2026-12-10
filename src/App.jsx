@@ -9,7 +9,7 @@ import CustomCursor from './components/CustomCursor';
 import CodingProfiles from './components/CodingProfiles';
 function App() {
   return (
-    <div className="min-h-screen bg-neo-bg font-sans text-neo-dark selection:bg-neo-main selection:text-white md:cursor-none">
+    <div className="min-h-screen bg-neo-bg font-sans text-neo-dark selection:bg-neo-main selection:text-white">
       <CustomCursor />
       <Navbar />
       <main>
