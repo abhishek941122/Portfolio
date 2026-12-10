@@ -4,26 +4,26 @@ import profileImg from '../assets/profile.jpg';
 
 const HeroSection = () => {
     return (
-        <section className="min-h-screen flex flex-col pt-20 relative overflow-hidden bg-neo-bg">
+        <section className="min-h-screen flex flex-col pt-24 relative overflow-hidden bg-neo-bg">
 
             {/* Hero Intro */}
-            <div className="container mx-auto px-4 text-center z-10 flex-grow flex flex-col justify-center items-center min-h-[80vh]">
+            <div className="container mx-auto px-4 text-center z-10 flex-grow flex flex-col justify-center items-center py-6">
                 <motion.div
                     initial={{ opacity: 0, y: 50 }}
                     animate={{ opacity: 1, y: 0 }}
                     transition={{ duration: 0.5 }}
                 >
-                    <div className="mb-6 flex justify-center">
-                        <div className="w-36 h-36 md:w-44 md:h-44 rounded-full border-4 border-black shadow-neo overflow-hidden bg-white">
+                    <div className="mb-4 flex justify-center">
+                        <div className="w-32 h-32 md:w-36 md:h-36 rounded-full border-4 border-black shadow-neo overflow-hidden bg-white">
                             <img
                                 src={profileImg}
                                 alt="Abhishek"
-                                className="w-full h-full object-cover"
+                                className="w-full h-full object-cover scale-110"
                             />
                         </div>
                     </div>
 
-                    <div className="inline-block bg-neo-main text-white px-4 py-1 border-3 border-black mb-6 font-bold shadow-neo transform -rotate-2">
+                    <div className="inline-block bg-neo-main text-white px-4 py-1 border-3 border-black mb-4 font-bold shadow-neo transform -rotate-2">
                         Hi !! This is <motion.span
                             animate={{ rotate: [0, 14, -8, 14, -4, 10, 0, 0] }}
                             transition={{
@@ -37,18 +37,18 @@ const HeroSection = () => {
                         >👋</motion.span>
                     </div>
 
-                    <h1 className="text-6xl md:text-8xl lg:text-9xl font-display font-black mb-6 leading-none uppercase">
+                    <h1 className="text-5xl md:text-7xl lg:text-8xl font-display font-black mb-4 leading-none uppercase">
                         Abhishek
-                        <span className="block text-2xl md:text-4xl mt-3 text-neo-main tracking-wide">
+                        <span className="block text-xl md:text-3xl mt-2 text-neo-main tracking-wide">
                             Full Stack &amp; GenAI Developer
                         </span>
                     </h1>
 
-                    <p className="text-xl md:text-2xl font-bold max-w-2xl mx-auto mb-10 bg-white border-3 border-black p-4 shadow-neo">
+                    <p className="text-lg md:text-xl font-bold max-w-2xl mx-auto mb-6 bg-white border-3 border-black p-4 shadow-neo">
                         I build things for the web. Sometimes they break, but mostly they look cool.
                     </p>
 
-                    <div className="flex flex-col md:flex-row gap-4 justify-center items-center mb-20">
+                    <div className="flex flex-col md:flex-row gap-4 justify-center items-center mb-12">
                         <a href="https://drive.google.com/file/d/1RUkMxrhlcH8L30s1ZHwp6Rzt6oXBCSeV/view?usp=drivesdk" target="_blank" rel="noopener noreferrer" className="neo-btn text-xl">
                             VIEW RESUME
                         </a>
