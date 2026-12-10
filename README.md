@@ -59,3 +59,12 @@ npm install
 ├── postcss.config.js
 └── vite.config.js
 ```
+
+## Author & Collaborator
+
+- **Author:** Abhishek
+- **Collaborator:** Sahil Yadav
+
+## Copyright
+
+© 2026 Abhishek. All rights reserved.
