@@ -1,4 +1,3 @@
-import React from 'react';
 import { motion } from 'framer-motion';
 import Education from './Education';
 
@@ -29,9 +28,8 @@ const HeroSection = () => {
 
                     <h1 className="text-6xl md:text-8xl lg:text-9xl font-display font-black mb-6 leading-none uppercase">
                         Abhishek
-                        <br />
-                        <span className="text-transparent bg-clip-text bg-linear-to-r from-neo-main to-neo-accent stroke-black" style={{ WebkitTextStroke: '3px black' }}>
-                    
+                        <span className="block text-2xl md:text-4xl mt-3 text-neo-main tracking-wide">
+                            Full Stack &amp; GenAI Developer
                         </span>
                     </h1>
 
@@ -40,7 +38,7 @@ const HeroSection = () => {
                     </p>
 
                     <div className="flex flex-col md:flex-row gap-4 justify-center items-center mb-20">
-                        <a href="https://drive.google.com/file/d/1RUkMxrhlcH8L30s1ZHwp6Rzt6oXBCSeV/view?usp=drivesdk" target='_blank' className="neo-btn text-xl">
+                        <a href="https://drive.google.com/file/d/1RUkMxrhlcH8L30s1ZHwp6Rzt6oXBCSeV/view?usp=drivesdk" target="_blank" rel="noopener noreferrer" className="neo-btn text-xl">
                             VIEW RESUME
                         </a>
                         <a href="#projects" className="px-6 py-3 bg-white text-black font-bold border-3 border-black shadow-neo transition-all duration-200 hover:translate-x-[3px] hover:translate-y-[3px] hover:shadow-neo-hover active:translate-x-[5px] active:translate-y-[5px] active:shadow-none text-xl">
